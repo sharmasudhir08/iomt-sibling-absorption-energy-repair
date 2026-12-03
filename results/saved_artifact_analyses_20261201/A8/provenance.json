@@ -1,0 +1,16 @@
+{
+ "item": "A8",
+ "label": "robustness",
+ "inputs": [
+  ".\\results\\stage2\\final_eval\\per_arm.csv",
+  ".\\results\\stage2\\final_eval\\verdicts.csv",
+  "earlier_study\\results_v3_paper3\\p4_analyses_20261121\\T3\\per_run_feature_scores.csv"
+ ],
+ "note": "seed bootstrap as in p8_04 (attacks of a seed kept together); 10,000 resamples; rng seed 20261201",
+ "script": ".\\scripts\\p8_10_saved_analyses.py",
+ "script_sha256": "fdc5335dc53012f5204866fd85ee6d1383cbd1f1ab389fa487a8abd31447ecf7",
+ "time": "2026-12-01T10:13:42",
+ "python": "3.12.4",
+ "numpy": "2.5.3",
+ "pandas": "3.0.6"
+}

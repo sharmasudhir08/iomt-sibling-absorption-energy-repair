@@ -1,0 +1,15 @@
+{
+ "item": "A2",
+ "label": "robustness",
+ "inputs": [
+  ".\\results\\stage2\\final_eval\\verdicts.csv",
+  ".\\results\\stage2\\final\\verdicts.csv"
+ ],
+ "note": "the eval half is primary (Protocol v2.1); full test is supplementary",
+ "script": ".\\scripts\\p8_10_saved_analyses.py",
+ "script_sha256": "fdc5335dc53012f5204866fd85ee6d1383cbd1f1ab389fa487a8abd31447ecf7",
+ "time": "2026-12-01T10:10:19",
+ "python": "3.12.4",
+ "numpy": "2.5.3",
+ "pandas": "3.0.6"
+}

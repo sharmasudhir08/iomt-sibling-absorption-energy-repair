@@ -1,0 +1,15 @@
+{
+ "item": "A10",
+ "label": "presentation",
+ "inputs": [
+  "runs/explore/*",
+  "runs/final/*"
+ ],
+ "note": "same seed and data order; differences come from non-deterministic GPU kernels under AMP",
+ "script": ".\\scripts\\p8_10_saved_analyses.py",
+ "script_sha256": "fdc5335dc53012f5204866fd85ee6d1383cbd1f1ab389fa487a8abd31447ecf7",
+ "time": "2026-12-01T10:15:59",
+ "python": "3.12.4",
+ "numpy": "2.5.3",
+ "pandas": "3.0.6"
+}

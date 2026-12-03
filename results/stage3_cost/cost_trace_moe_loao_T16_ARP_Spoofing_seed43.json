@@ -1,0 +1,41 @@
+{
+  "energy": {
+    "ms_per_window_median": 0.23528749999890408,
+    "ms_per_window_all": [
+      0.26735810546973937,
+      0.23215698242218252,
+      0.22432792968629656,
+      0.246119238280329,
+      0.23528749999890408
+    ]
+  },
+  "knn": {
+    "ms_per_window_median": 1.9860069824222393,
+    "ms_per_window_all": [
+      2.0340743164073416,
+      1.9860069824222393,
+      1.8864584472648716,
+      2.1867988769521673,
+      1.8918205566400559
+    ]
+  },
+  "knn_bank_windows": 200000,
+  "embedding_dim": 128,
+  "knn_extra_memory_mb": 97.65625,
+  "energy_extra_memory_mb": 0.0,
+  "run": "trace_moe_loao_T16_ARP_Spoofing_seed43",
+  "threads": 1,
+  "batch": 1024,
+  "k": 50,
+  "versions": {
+    "python": "3.12.4",
+    "numpy": "2.5.3",
+    "sklearn": "1.9.1",
+    "host": "host",
+    "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "torch": "2.5.1+cu121",
+    "cuda": true,
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU"
+  },
+  "script_sha256": "59e47bf078ff12abbac22be2bc44444238a899c174279b9a0caeed56d15c73ba"
+}

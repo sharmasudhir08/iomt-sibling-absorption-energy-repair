@@ -1,0 +1,20 @@
+{
+  "script": ".\\scripts\\p8_01_stage1_decompose.py",
+  "script_sha256": "4f85160e9f4b94660953274cb1aa0729a2b03fe687cbd541740d7f47cb8bf5d8",
+  "helpers_sha256": "3b5a911b54992d6fc611f82625cc80b51c310ca9a9880de15e41f738855e3f09",
+  "config": ".\\config\\paper8.yaml",
+  "config_sha256": "89af1ca5416ef1152b6d9796a8d741db63768e370baaddcf9ee87c28d27b59d0",
+  "versions": {
+    "python": "3.12.4",
+    "numpy": "2.5.3",
+    "sklearn": "1.9.1",
+    "host": "host",
+    "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "torch": "2.5.1+cu121",
+    "cuda": true,
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU"
+  },
+  "n_runs": 75,
+  "seconds": 128.2,
+  "finished": "2026-11-30 21:11:11"
+}

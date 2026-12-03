@@ -1,0 +1,8 @@
+{
+  "inputs": {
+    "results\\stage2\\final\\odin.csv": "1fb65b6b0ccd47dc8b0d7428fdc0c6c04cdc7ab0fc2ed8ddca0b4067d8e022b4",
+    "results\\stage2\\final\\per_arm.csv": "b6ec98c97767c0c233ac05fceb1f59c0c09574745c2aa92849a0b38c4e55bf93"
+  },
+  "script_sha256": "a81fea456a0a20bc2ba452a983ebc2ff3a7fbed68646d4d8b32b01d70b9d9cac",
+  "label": "presentation/robustness (protocol amendment ODIN-wide, 1 Dec 2026)"
+}

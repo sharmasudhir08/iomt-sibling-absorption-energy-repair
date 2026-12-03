@@ -1,0 +1,14 @@
+{
+ "item": "A6",
+ "label": "presentation",
+ "inputs": [
+  ".\\results\\stage2\\final_eval\\stage3.csv"
+ ],
+ "note": "budget is set on Benign validation windows",
+ "script": ".\\scripts\\p8_10_saved_analyses.py",
+ "script_sha256": "fdc5335dc53012f5204866fd85ee6d1383cbd1f1ab389fa487a8abd31447ecf7",
+ "time": "2026-12-01T10:12:04",
+ "python": "3.12.4",
+ "numpy": "2.5.3",
+ "pandas": "3.0.6"
+}

@@ -1,0 +1,21 @@
+{
+  "item": "B2",
+  "label": "presentation",
+  "inputs": [
+    "results/stage2/final_eval/stage3.csv"
+  ],
+  "note": "",
+  "script": ".\\scripts\\p8_13_posthoc_analyses.py",
+  "script_sha256": "aadf05f0dc6da9e4890e9b4fa9474a1e578a446162e0aec0a1425d020900d827",
+  "time": "2026-12-01T15:35:46",
+  "versions": {
+    "python": "3.12.4",
+    "numpy": "2.5.3",
+    "sklearn": "1.9.1",
+    "host": "host",
+    "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "torch": "2.5.1+cu121",
+    "cuda": true,
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU"
+  }
+}

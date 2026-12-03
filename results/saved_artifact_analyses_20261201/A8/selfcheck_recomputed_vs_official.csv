@@ -1,0 +1,11 @@
+hypothesis,model,mean_recomputed,mean_official,verdict_recomputed,verdict_official
+H3a,trace_moe,0.041,0.041,INCONCLUSIVE,INCONCLUSIVE
+H3a,transformer,-0.0237,-0.0237,INCONCLUSIVE,INCONCLUSIVE
+H3b,trace_moe,0.0746,0.0746,INCONCLUSIVE,INCONCLUSIVE
+H3b,transformer,-0.0552,-0.0552,INCONCLUSIVE,INCONCLUSIVE
+H3c,trace_moe,0.1056,0.1056,SUPPORTED,SUPPORTED
+H3c,transformer,0.0444,0.0444,INCONCLUSIVE,INCONCLUSIVE
+H3d,trace_moe,-0.0833,-0.0833,NOT SUPPORTED (opposite),NOT SUPPORTED (opposite)
+H3d,transformer,-0.1234,-0.1234,NOT SUPPORTED (opposite),NOT SUPPORTED (opposite)
+H3e,trace_moe,0.0255,0.0255,INCONCLUSIVE,INCONCLUSIVE
+H3e,transformer,0.2865,0.2865,SUPPORTED,SUPPORTED

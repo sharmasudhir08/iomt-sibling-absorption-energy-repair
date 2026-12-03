@@ -1,0 +1,8 @@
+hypothesis,model,group,contrast,metric,n_seeds,seeds_positive,mean,lo,hi,verdict
+H3a,trace_moe,flood,G - N,A_sib_raw,1,1,0.12243769955972539,0.12243769955972539,0.12243769955972539,single seed: no verdict
+H3b,trace_moe,flood,G - base,A_sib_raw,1,1,0.40003799101567256,0.40003799101567256,0.40003799101567256,single seed: no verdict
+H3c,trace_moe,benign,P - N,A_sib_raw,1,1,0.1415159341512566,0.1415159341512566,0.1415159341512566,single seed: no verdict
+H3d,trace_moe,benign,G - N,A_sib_raw,1,0,-0.09533997952529012,-0.09533997952529012,-0.09533997952529012,single seed: no verdict
+H3e,trace_moe,flood,F2 - G,A_sib_raw,1,0,-0.22002105087394058,-0.22002105087394058,-0.22002105087394058,single seed: no verdict
+H4a,trace_moe,all,G - base,known_macro_f1_19,1,1,0.006781705607182475,0.006781705607182475,0.006781705607182475,single seed: no verdict
+H4b,trace_moe,all,P - base,known_macro_f1_19,1,1,0.012532188501104446,0.012532188501104446,0.012532188501104446,single seed: no verdict

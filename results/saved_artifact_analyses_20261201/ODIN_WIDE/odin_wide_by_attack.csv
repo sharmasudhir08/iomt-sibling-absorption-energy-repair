@@ -1,0 +1,11 @@
+model,attack,A_energy,A_msp,A_eps0,A_old,A_wide,FPR_old,FPR_wide,eps_wide_modal
+trace_moe,ARP_Spoofing,0.966,0.969,0.899,0.896,0.883,0.324,0.379,0.04
+trace_moe,MQTT-DDoS-Publish_Flood,0.327,0.379,0.234,0.264,0.245,0.93,0.925,0.08
+trace_moe,MQTT-Malformed_Data,0.981,0.982,0.942,0.933,0.919,0.284,0.352,0.04
+trace_moe,Recon-VulScan,0.969,0.971,0.867,0.871,0.865,0.446,0.459,0.04
+trace_moe,TCP_IP-DoS-UDP,0.316,0.442,0.438,0.427,0.41,0.684,0.714,0.04
+transformer,ARP_Spoofing,0.982,0.961,0.943,0.931,0.92,0.724,0.834,0.04
+transformer,MQTT-DDoS-Publish_Flood,0.116,0.297,0.067,0.073,0.068,0.998,0.998,0.04
+transformer,MQTT-Malformed_Data,0.982,0.955,0.862,0.838,0.82,0.707,0.739,0.04
+transformer,Recon-VulScan,0.974,0.934,0.819,0.8,0.775,0.806,0.814,0.04
+transformer,TCP_IP-DoS-UDP,0.667,0.579,0.71,0.705,0.696,0.357,0.365,0.04

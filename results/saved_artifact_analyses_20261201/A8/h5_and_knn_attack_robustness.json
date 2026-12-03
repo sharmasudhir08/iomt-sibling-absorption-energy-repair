@@ -1,0 +1,36 @@
+{
+ "H5_spearman_all": -0.8093402316228391,
+ "n": 200,
+ "cluster_bootstrap_by_attack_2.5": -0.9372970943929828,
+ "cluster_bootstrap_by_attack_97.5": -0.13615498163899697,
+ "leave_one_attack_out": {
+  "TCP_IP-DoS-UDP": -0.6415465548233732,
+  "MQTT-DDoS-Publish_Flood": -0.6375277690916212,
+  "ARP_Spoofing": -0.8820144561247665,
+  "Recon-VulScan": -0.8800610584521417,
+  "MQTT-Malformed_Data": -0.8744070693550096
+ },
+ "knn_vs_absorber_leave_one_attack_out": {
+  "energy_auroc": {
+   "TCP_IP-DoS-UDP": -0.766268407891081,
+   "MQTT-DDoS-Publish_Flood": -0.7323701028063352,
+   "ARP_Spoofing": -0.8849680466796335,
+   "Recon-VulScan": -0.8834676298971937,
+   "MQTT-Malformed_Data": -0.884023339816616
+  },
+  "knn50_auroc": {
+   "TCP_IP-DoS-UDP": -0.681633787163101,
+   "MQTT-DDoS-Publish_Flood": -0.535537649347041,
+   "ARP_Spoofing": -0.6020005557099195,
+   "Recon-VulScan": -0.7131981105862741,
+   "MQTT-Malformed_Data": -0.6149485968324535
+  },
+  "mahalanobis_lw_auroc": {
+   "TCP_IP-DoS-UDP": -0.5655459849958323,
+   "MQTT-DDoS-Publish_Flood": 0.4079466518477356,
+   "ARP_Spoofing": -0.20350097249235902,
+   "Recon-VulScan": -0.2446790775215338,
+   "MQTT-Malformed_Data": -0.23239788830230626
+  }
+ }
+}

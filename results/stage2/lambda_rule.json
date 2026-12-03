@@ -1,0 +1,10 @@
+{
+  "rule": "if known macro-F1 of F, G or P is > 0.01 below base after the 1-epoch smoke, lambda = 0.01",
+  "f1_drop": {
+    "F": -0.0030987802895211525,
+    "G": -0.0022631249187525793,
+    "P": -0.0026042982826581795
+  },
+  "switch_to_fallback": false,
+  "lambda_for_pilot_and_full": 0.1
+}

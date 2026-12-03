@@ -1,0 +1,15 @@
+model,arm,runs,seconds_mean,seconds_sum,peak_gpu_mb_max,scripts,configs
+trace_moe,F2,25,300.8,7520.8,222.1,1,1
+trace_moe,G,25,200.5,5012.9,221.8,1,1
+trace_moe,N,25,197.3,4933.6,222.1,1,1
+trace_moe,P,25,200.7,5016.6,320.9,1,1
+trace_moe,base,25,43.0,1075.1,208.7,1,1
+trace_moe,odin,25,227.1,5678.3,232.9,1,1
+trace_moe,odin_wide,25,255.9,6397.2,234.0,1,1
+transformer,F2,25,153.1,3827.0,88.0,1,1
+transformer,G,25,126.2,3155.9,94.1,1,1
+transformer,N,25,112.9,2823.4,88.0,1,1
+transformer,P,25,124.0,3099.2,318.1,1,1
+transformer,base,25,35.9,898.5,77.5,1,1
+transformer,odin,25,151.0,3775.8,153.3,1,1
+transformer,odin_wide,25,118.2,2955.7,153.3,1,1

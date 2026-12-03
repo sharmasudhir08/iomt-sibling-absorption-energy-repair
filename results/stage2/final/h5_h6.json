@@ -1,0 +1,19 @@
+{
+  "H5": {
+    "n_runs": 200,
+    "spearman": -0.7789161515663199,
+    "lo": -0.8470982478632827,
+    "hi": -0.6904489470518654,
+    "verdict": "SUPPORTED"
+  },
+  "H6": {
+    "arm": "G",
+    "n_seeds": 5,
+    "mean": 0.1169679658746341,
+    "lo": -0.08323588727906141,
+    "hi": 0.38370301926440453,
+    "benign_test_alert_rate": 0.016612577144073208,
+    "alert_within_2x_budget": true,
+    "verdict": "INCONCLUSIVE"
+  }
+}

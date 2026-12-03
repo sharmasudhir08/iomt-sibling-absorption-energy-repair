@@ -1,0 +1,272 @@
+{
+  "plan": "Paper8-Plan_v7_final.md (design of v6)",
+  "label": "final",
+  "run": "transformer_loao_T16_Recon-VulScan_seed45",
+  "model": "transformer",
+  "attack": "Recon-VulScan",
+  "seed": 45,
+  "sibling": "Benign",
+  "epochs": 1,
+  "max_steps": 0,
+  "max_eval": 0,
+  "device": "cuda",
+  "config_sha256": "e64534d3f50dbb05a0ed14a7395ead6bbc443862a3cdd440dedb41631f67fda6",
+  "script_sha256": "546794e389a17f08d1f6577681758171f6995e235b26f032339c3d4dfe7b1cad",
+  "helpers_sha256": "58959bbedaf8342a36a4d70a957402bdc1f3ec4727a6329a05c62e8e17d8b6c7",
+  "base_model_sha256": "7c8374821a5c8c13493e033c2733a0dd02b4f4f3b2bb2e8d44e42451d3a32760",
+  "versions": {
+    "python": "3.12.4",
+    "numpy": "2.5.3",
+    "sklearn": "1.9.1",
+    "host": "host",
+    "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "torch": "2.5.1+cu121",
+    "cuda": true,
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU"
+  },
+  "windows_build_s": 38.1,
+  "margins": {
+    "m_in": [
+      7.081007957458496,
+      6.232458114624023,
+      12.001835823059082,
+      17.849231719970703,
+      14.29390811920166,
+      17.40738868713379,
+      6.041787147521973,
+      6.796629905700684,
+      10.898778915405273,
+      6.06685209274292,
+      10.898778915405273,
+      14.671341896057129,
+      17.390684127807617,
+      14.87656307220459,
+      13.837566375732422,
+      15.092251777648926,
+      11.738842964172363,
+      15.025491714477539,
+      10.691203117370605
+    ],
+    "m_out": [
+      3.991126298904419,
+      3.759876251220703,
+      9.471259117126465,
+      15.093914985656738,
+      11.882793426513672,
+      14.672423362731934,
+      3.7646729946136475,
+      4.215505123138428,
+      4.416876792907715,
+      3.494938373565674,
+      4.416876792907715,
+      10.465084075927734,
+      14.526824951171875,
+      11.847975730895996,
+      11.688362121582031,
+      9.217425346374512,
+      9.206839561462402,
+      12.358656883239746,
+      8.544881820678711
+    ],
+    "fallback_classes": [
+      8,
+      10
+    ]
+  },
+  "arm": "F2",
+  "A_pool_raw": 0.9798073887130369,
+  "A_pool_z": 0.5178051734051509,
+  "A_pool_pct": 0.5104677534939368,
+  "A_sib_raw": 0.5112261461854005,
+  "A_sib_z": 0.5706610543288655,
+  "FPR95_pool_raw": 0.04218465957215493,
+  "FPR95_pool_z": 0.9487620001163035,
+  "n_unknown": 1016,
+  "n_known": 1582068,
+  "n_sibling": 37592,
+  "absorbed_by_sibling": 0.3110236220472441,
+  "n_fallback_classes": 2,
+  "A_pool_msp": 0.9736243832800403,
+  "A_pool_pc": 0.9886795964965341,
+  "A_sib_pc": 0.8660967115008554,
+  "FPR95_pool_pc": 0.02894313013094254,
+  "known_macro_f1_19": 0.8218706439733965,
+  "heldout_called_attack": 0.6476377952755905,
+  "absorber": "Recon-Port_Scan",
+  "absorber_share": 0.3661417322834646,
+  "absorber_val_pct": 0.03086879282632603,
+  "stage3": {
+    "raw_b0.01": {
+      "threshold": -6.690220284461975,
+      "heldout_detection": 0.09940944881889764,
+      "benign_test_alert_rate": 0.008086826984464779,
+      "benign_alerts_per_10k": 80.86826984464778
+    },
+    "raw_b0.05": {
+      "threshold": -7.235836863517761,
+      "heldout_detection": 0.24803149606299213,
+      "benign_test_alert_rate": 0.059294530751223665,
+      "benign_alerts_per_10k": 592.9453075122367
+    },
+    "z_b0.01": {
+      "threshold": 3.427807393527774,
+      "heldout_detection": 0.06988188976377953,
+      "benign_test_alert_rate": 0.007634603107044052,
+      "benign_alerts_per_10k": 76.34603107044052
+    },
+    "z_b0.05": {
+      "threshold": 1.8224718020998014,
+      "heldout_detection": 0.23031496062992127,
+      "benign_test_alert_rate": 0.060917216429027456,
+      "benign_alerts_per_10k": 609.1721642902745
+    },
+    "pc_b0.01": {
+      "threshold": -2.7259345889091486,
+      "heldout_detection": 0.2559055118110236,
+      "benign_test_alert_rate": 0.010746967439880826,
+      "benign_alerts_per_10k": 107.46967439880825
+    },
+    "pc_b0.05": {
+      "threshold": -3.682608127593994,
+      "heldout_detection": 0.5246062992125984,
+      "benign_test_alert_rate": 0.08217173866780166,
+      "benign_alerts_per_10k": 821.7173866780165
+    }
+  },
+  "halves": {
+    "dev": {
+      "A_pool_raw": 0.9799836573087556,
+      "A_pool_z": 0.5649186931700033,
+      "A_pool_pct": 0.5493234003388983,
+      "A_sib_raw": 0.5116285840679788,
+      "A_sib_z": 0.5378725453396852,
+      "FPR95_pool_raw": 0.04350656738682477,
+      "FPR95_pool_z": 0.9268523317699708,
+      "n_unknown": 508,
+      "n_known": 791030,
+      "n_sibling": 18796,
+      "absorbed_by_sibling": 0.38976377952755903,
+      "n_fallback_classes": 2,
+      "A_pool_msp": 0.9691286121921573,
+      "A_pool_pc": 0.98668397283478,
+      "A_sib_pc": 0.7867315126522145,
+      "FPR95_pool_pc": 0.03279268801436102,
+      "known_macro_f1_19": 0.8190807910969983,
+      "heldout_called_attack": 0.5452755905511811,
+      "absorber": "Benign",
+      "absorber_share": 0.38976377952755903,
+      "absorber_val_pct": 0.021072667287031555,
+      "stage3": {
+        "raw_b0.01": {
+          "threshold": -6.690220284461975,
+          "heldout_detection": 0.1062992125984252,
+          "benign_test_alert_rate": 0.014258352841030006,
+          "benign_alerts_per_10k": 142.58352841030006
+        },
+        "raw_b0.05": {
+          "threshold": -7.235836863517761,
+          "heldout_detection": 0.2559055118110236,
+          "benign_test_alert_rate": 0.09794637156841882,
+          "benign_alerts_per_10k": 979.4637156841882
+        },
+        "z_b0.01": {
+          "threshold": 3.427807393527774,
+          "heldout_detection": 0.08661417322834646,
+          "benign_test_alert_rate": 0.013513513513513514,
+          "benign_alerts_per_10k": 135.13513513513513
+        },
+        "z_b0.05": {
+          "threshold": 1.8224718020998014,
+          "heldout_detection": 0.25393700787401574,
+          "benign_test_alert_rate": 0.10177697382421792,
+          "benign_alerts_per_10k": 1017.7697382421792
+        },
+        "pc_b0.01": {
+          "threshold": -2.7259345889091486,
+          "heldout_detection": 0.265748031496063,
+          "benign_test_alert_rate": 0.01968503937007874,
+          "benign_alerts_per_10k": 196.8503937007874
+        },
+        "pc_b0.05": {
+          "threshold": -3.682608127593994,
+          "heldout_detection": 0.5019685039370079,
+          "benign_test_alert_rate": 0.1510427750585231,
+          "benign_alerts_per_10k": 1510.427750585231
+        }
+      }
+    },
+    "eval": {
+      "A_pool_raw": 0.9795475012070753,
+      "A_pool_z": 0.4700802359992939,
+      "A_pool_pct": 0.47117990245369423,
+      "A_sib_raw": 0.5053675141134066,
+      "A_sib_z": 0.5871984615590853,
+      "FPR95_pool_raw": 0.04173377258741046,
+      "FPR95_pool_z": 0.9527848219680977,
+      "n_unknown": 508,
+      "n_known": 791038,
+      "n_sibling": 18796,
+      "absorbed_by_sibling": 0.23228346456692914,
+      "n_fallback_classes": 2,
+      "A_pool_msp": 0.9781667615717037,
+      "A_pool_pc": 0.9908798728683271,
+      "A_sib_pc": 0.9540466496473534,
+      "FPR95_pool_pc": 0.023179670256043325,
+      "known_macro_f1_19": 0.8344102808092864,
+      "heldout_called_attack": 0.75,
+      "absorber": "Recon-Port_Scan",
+      "absorber_share": 0.48031496062992124,
+      "absorber_val_pct": 0.03086879282632603,
+      "stage3": {
+        "raw_b0.01": {
+          "threshold": -6.690220284461975,
+          "heldout_detection": 0.09251968503937008,
+          "benign_test_alert_rate": 0.001915301127899553,
+          "benign_alerts_per_10k": 19.153011278995532
+        },
+        "raw_b0.05": {
+          "threshold": -7.235836863517761,
+          "heldout_detection": 0.24015748031496062,
+          "benign_test_alert_rate": 0.020642689934028517,
+          "benign_alerts_per_10k": 206.42689934028516
+        },
+        "z_b0.01": {
+          "threshold": 3.427807393527774,
+          "heldout_detection": 0.0531496062992126,
+          "benign_test_alert_rate": 0.0017556927005745904,
+          "benign_alerts_per_10k": 17.556927005745905
+        },
+        "z_b0.05": {
+          "threshold": 1.8224718020998014,
+          "heldout_detection": 0.20669291338582677,
+          "benign_test_alert_rate": 0.020057459033836985,
+          "benign_alerts_per_10k": 200.57459033836986
+        },
+        "pc_b0.01": {
+          "threshold": -2.7259345889091486,
+          "heldout_detection": 0.24606299212598426,
+          "benign_test_alert_rate": 0.0018088955096829114,
+          "benign_alerts_per_10k": 18.088955096829114
+        },
+        "pc_b0.05": {
+          "threshold": -3.682608127593994,
+          "heldout_detection": 0.547244094488189,
+          "benign_test_alert_rate": 0.01330070227708023,
+          "benign_alerts_per_10k": 133.0070227708023
+        }
+      }
+    }
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.0178166293398094,
+      "energy_in": 0.07794731733052274,
+      "energy_out": 0.08652123248634085,
+      "steps": 4219,
+      "seconds": 115.4
+    }
+  ],
+  "seconds": 146.3,
+  "peak_gpu_mb": 88.0
+}

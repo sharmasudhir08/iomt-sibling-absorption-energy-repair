@@ -1,0 +1,13 @@
+subset,score,n,spearman,lo,hi
+all 75,energy_auroc,75,-0.85,-0.908,-0.744
+all 75,knn50_auroc,75,-0.659,-0.756,-0.525
+all 75,mahalanobis_lw_auroc,75,-0.186,-0.428,0.101
+bilstm_dnn,energy_auroc,25,-0.756,-0.912,-0.488
+bilstm_dnn,knn50_auroc,25,-0.435,-0.776,-0.021
+bilstm_dnn,mahalanobis_lw_auroc,25,-0.215,-0.64,0.273
+trace_moe,energy_auroc,25,-0.759,-0.903,-0.457
+trace_moe,knn50_auroc,25,-0.666,-0.85,-0.288
+trace_moe,mahalanobis_lw_auroc,25,-0.042,-0.494,0.473
+transformer,energy_auroc,25,-0.768,-0.932,-0.444
+transformer,knn50_auroc,25,-0.759,-0.845,-0.542
+transformer,mahalanobis_lw_auroc,25,-0.286,-0.661,0.234

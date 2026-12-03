@@ -1,0 +1,14 @@
+{
+ "item": "A4",
+ "label": "exploratory",
+ "inputs": [
+  "runs/final/*/<arm>/scores.npz (test_pred, test_y, test_half)"
+ ],
+ "note": "shares of held-out eval-half windows assigned to each known class",
+ "script": ".\\scripts\\p8_10_saved_analyses.py",
+ "script_sha256": "fdc5335dc53012f5204866fd85ee6d1383cbd1f1ab389fa487a8abd31447ecf7",
+ "time": "2026-12-01T10:10:48",
+ "python": "3.12.4",
+ "numpy": "2.5.3",
+ "pandas": "3.0.6"
+}

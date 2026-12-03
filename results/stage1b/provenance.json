@@ -1,0 +1,20 @@
+{
+  "e1b": {
+    "spearman_raw": -0.84950213371266,
+    "spearman_pc": -0.8111806543385491,
+    "n_runs": 75
+  },
+  "script_sha256": "1fed19f8a7a450a978f955e67496f59a79c319f43a40763b4ccf6c36ca268143",
+  "config_sha256": "e64534d3f50dbb05a0ed14a7395ead6bbc443862a3cdd440dedb41631f67fda6",
+  "versions": {
+    "python": "3.12.4",
+    "numpy": "2.5.3",
+    "sklearn": "1.9.1",
+    "host": "host",
+    "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "torch": "2.5.1+cu121",
+    "cuda": true,
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU"
+  },
+  "seconds": 1199.2
+}

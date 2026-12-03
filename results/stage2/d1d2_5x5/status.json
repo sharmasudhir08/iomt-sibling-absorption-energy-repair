@@ -1,0 +1,18 @@
+{
+ "d2_trace_moe": {
+  "complete": true,
+  "units": 125
+ },
+ "d1_trace_moe": {
+  "complete": true,
+  "units": 125
+ },
+ "d2_transformer": {
+  "complete": true,
+  "units": 125
+ },
+ "d1_transformer": {
+  "complete": true,
+  "units": 125
+ }
+}

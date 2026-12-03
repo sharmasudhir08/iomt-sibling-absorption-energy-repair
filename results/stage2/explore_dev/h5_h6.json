@@ -1,0 +1,19 @@
+{
+  "H5": {
+    "n_runs": 10,
+    "spearman": -0.7575757575757575,
+    "lo": -1.0,
+    "hi": -0.11111111111111109,
+    "verdict": "INCONCLUSIVE"
+  },
+  "H6": {
+    "arm": "G",
+    "n_seeds": 1,
+    "mean": 0.24133661762048098,
+    "lo": 0.24133661762048098,
+    "hi": 0.24133661762048098,
+    "benign_test_alert_rate": 0.022451585443711425,
+    "alert_within_2x_budget": false,
+    "verdict": "single seed: no verdict (but Benign alert rate above 2x budget)"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "rule": "known class receiving most held-out test windows from the TRACE-MoE base model, summed over seeds",
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "siblings": {
+    "ARP_Spoofing": {
+      "sibling": "Benign",
+      "sibling_index": 1,
+      "held_out_index": 0,
+      "share": 0.5898207056101793,
+      "counts": {
+        "Benign": 5099,
+        "MQTT-Malformed_Data": 1,
+        "Recon-OS_Scan": 97,
+        "Recon-Ping_Sweep": 19,
+        "Recon-Port_Scan": 2922,
+        "Recon-VulScan": 507
+      }
+    },
+    "Recon-VulScan": {
+      "sibling": "Benign",
+      "sibling_index": 1,
+      "held_out_index": 10,
+      "share": 0.38070866141732285,
+      "counts": {
+        "ARP_Spoofing": 264,
+        "Benign": 1934,
+        "MQTT-DoS-Publish_Flood": 1,
+        "MQTT-Malformed_Data": 78,
+        "Recon-OS_Scan": 1381,
+        "Recon-Ping_Sweep": 25,
+        "Recon-Port_Scan": 1396,
+        "TCP_IP-DDoS-TCP": 1
+      }
+    },
+    "MQTT-Malformed_Data": {
+      "sibling": "Benign",
+      "sibling_index": 1,
+      "held_out_index": 6,
+      "share": 0.48325635103926096,
+      "counts": {
+        "ARP_Spoofing": 1786,
+        "Benign": 4185,
+        "MQTT-DoS-Connect_Flood": 4,
+        "Recon-OS_Scan": 1505,
+        "Recon-Ping_Sweep": 2,
+        "Recon-Port_Scan": 1168,
+        "Recon-VulScan": 10
+      }
+    },
+    "TCP_IP-DoS-UDP": {
+      "sibling": "TCP_IP-DDoS-UDP",
+      "sibling_index": 14,
+      "held_out_index": 18,
+      "share": 0.9999418342567145,
+      "counts": {
+        "ARP_Spoofing": 2,
+        "TCP_IP-DDoS-ICMP": 3,
+        "TCP_IP-DDoS-TCP": 3,
+        "TCP_IP-DDoS-UDP": 687650,
+        "TCP_IP-DoS-ICMP": 16,
+        "TCP_IP-DoS-SYN": 16
+      }
+    },
+    "MQTT-DDoS-Publish_Flood": {
+      "sibling": "MQTT-DoS-Publish_Flood",
+      "sibling_index": 5,
+      "held_out_index": 3,
+      "share": 0.9852160457088441,
+      "counts": {
+        "ARP_Spoofing": 18,
+        "Benign": 3,
+        "MQTT-DoS-Connect_Flood": 99,
+        "MQTT-DoS-Publish_Flood": 41384,
+        "MQTT-Malformed_Data": 28,
+        "Recon-OS_Scan": 7,
+        "Recon-Port_Scan": 60,
+        "Recon-VulScan": 1,
+        "TCP_IP-DDoS-SYN": 395,
+        "TCP_IP-DDoS-TCP": 3,
+        "TCP_IP-DoS-ICMP": 2,
+        "TCP_IP-DoS-TCP": 5
+      }
+    }
+  }
+}

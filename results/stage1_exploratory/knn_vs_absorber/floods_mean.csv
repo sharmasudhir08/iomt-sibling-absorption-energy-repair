@@ -1,0 +1,7 @@
+model,attack,absorber_val_pct,energy_auroc,knn50_auroc,mahalanobis_lw_auroc
+bilstm_dnn,MQTT-DDoS-Publish_Flood,0.809,0.334,0.933,0.818
+bilstm_dnn,TCP_IP-DoS-UDP,0.705,0.665,0.978,0.996
+trace_moe,MQTT-DDoS-Publish_Flood,0.756,0.326,0.838,0.691
+trace_moe,TCP_IP-DoS-UDP,0.67,0.314,0.886,0.982
+transformer,MQTT-DDoS-Publish_Flood,0.946,0.116,0.857,0.711
+transformer,TCP_IP-DoS-UDP,0.249,0.667,0.752,0.967

@@ -1,0 +1,20 @@
+{
+  "item": "E2",
+  "label": "exploratory (deployment)",
+  "inputs": [
+    "runs/final/*/<arm>/scores.npz"
+  ],
+  "script": ".\\scripts\\p8_17_posthoc2_analyses.py",
+  "script_sha256": "07fc0eec8a66d3a23c841af42e5258589e209ab9be36bba083a325effb0ad65b",
+  "time": "2026-12-02T09:58:32",
+  "versions": {
+    "python": "3.12.4",
+    "numpy": "2.5.3",
+    "sklearn": "1.9.1",
+    "host": "host",
+    "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "torch": "2.5.1+cu121",
+    "cuda": true,
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU"
+  }
+}

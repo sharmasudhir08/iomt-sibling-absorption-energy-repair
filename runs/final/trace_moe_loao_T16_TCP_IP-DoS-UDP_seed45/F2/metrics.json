@@ -1,0 +1,273 @@
+{
+  "plan": "Paper8-Plan_v7_final.md (design of v6)",
+  "label": "final",
+  "run": "trace_moe_loao_T16_TCP_IP-DoS-UDP_seed45",
+  "model": "trace_moe",
+  "attack": "TCP_IP-DoS-UDP",
+  "seed": 45,
+  "sibling": "TCP_IP-DDoS-UDP",
+  "epochs": 1,
+  "max_steps": 0,
+  "max_eval": 0,
+  "device": "cuda",
+  "config_sha256": "e64534d3f50dbb05a0ed14a7395ead6bbc443862a3cdd440dedb41631f67fda6",
+  "script_sha256": "546794e389a17f08d1f6577681758171f6995e235b26f032339c3d4dfe7b1cad",
+  "helpers_sha256": "58959bbedaf8342a36a4d70a957402bdc1f3ec4727a6329a05c62e8e17d8b6c7",
+  "base_model_sha256": "acca78dd06be556b3904c3cd752f9d9edd1a3891559bb85ead853f2d868e43a1",
+  "versions": {
+    "python": "3.12.4",
+    "numpy": "2.5.3",
+    "sklearn": "1.9.1",
+    "host": "host",
+    "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "torch": "2.5.1+cu121",
+    "cuda": true,
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU"
+  },
+  "windows_build_s": 33.1,
+  "margins": {
+    "m_in": [
+      3.879474401473999,
+      4.159253120422363,
+      8.42327880859375,
+      19.752798080444336,
+      11.614025115966797,
+      13.181011199951172,
+      3.600835084915161,
+      4.301152229309082,
+      6.313186168670654,
+      4.939996719360352,
+      6.313186168670654,
+      5.901580810546875,
+      13.068306922912598,
+      9.544711112976074,
+      19.267343521118164,
+      9.987948417663574,
+      7.278298854827881,
+      7.976770877838135,
+      6.313186168670654
+    ],
+    "m_out": [
+      0.37321737408638,
+      1.332931637763977,
+      4.927481651306152,
+      15.67790699005127,
+      9.008903503417969,
+      9.613950729370117,
+      1.0151101350784302,
+      -1.5143709182739258,
+      2.5734899044036865,
+      1.6233876943588257,
+      2.5734899044036865,
+      3.592388391494751,
+      10.869275093078613,
+      6.58808708190918,
+      14.267500877380371,
+      7.583463668823242,
+      4.869696617126465,
+      5.226652145385742,
+      2.5734899044036865
+    ],
+    "fallback_classes": [
+      8,
+      10,
+      18
+    ]
+  },
+  "arm": "F2",
+  "A_pool_raw": 0.2527615587181216,
+  "A_pool_z": 0.960623634661684,
+  "A_pool_pct": 0.9664269037368143,
+  "A_sib_raw": 0.9900200768271241,
+  "A_sib_z": 0.990074201502021,
+  "FPR95_pool_raw": 0.7588113930050564,
+  "FPR95_pool_z": 0.13082940756207878,
+  "n_unknown": 137538,
+  "n_known": 1447274,
+  "n_sibling": 362040,
+  "absorbed_by_sibling": 0.9996001105149123,
+  "n_fallback_classes": 3,
+  "A_pool_msp": 0.25187196939851797,
+  "A_pool_pc": 0.2517849813470286,
+  "A_sib_pc": 0.9900200050316965,
+  "FPR95_pool_pc": 0.7588113930050564,
+  "known_macro_f1_19": 0.8017406085473825,
+  "heldout_called_attack": 0.9998618563596969,
+  "absorber": "TCP_IP-DDoS-UDP",
+  "absorber_share": 0.9996001105149123,
+  "absorber_val_pct": 0.857797824553588,
+  "stage3": {
+    "raw_b0.01": {
+      "threshold": -3.894819021224973,
+      "heldout_detection": 0.0013014585060128836,
+      "benign_test_alert_rate": 0.013699723345392637,
+      "benign_alerts_per_10k": 136.99723345392636
+    },
+    "raw_b0.05": {
+      "threshold": -5.019147276878357,
+      "heldout_detection": 0.0015922872224403437,
+      "benign_test_alert_rate": 0.061475845924664825,
+      "benign_alerts_per_10k": 614.7584592466483
+    },
+    "z_b0.01": {
+      "threshold": 3.5027245234395687,
+      "heldout_detection": 0.5850746702729428,
+      "benign_test_alert_rate": 0.01566822728240051,
+      "benign_alerts_per_10k": 156.68227282400508
+    },
+    "z_b0.05": {
+      "threshold": 1.5711479888045041,
+      "heldout_detection": 0.9051389434192733,
+      "benign_test_alert_rate": 0.06206107682485635,
+      "benign_alerts_per_10k": 620.6107682485635
+    },
+    "pc_b0.01": {
+      "threshold": -0.07203723825514081,
+      "heldout_detection": 0.0007779668164434556,
+      "benign_test_alert_rate": 0.018381570546924877,
+      "benign_alerts_per_10k": 183.81570546924877
+    },
+    "pc_b0.05": {
+      "threshold": -1.684368908405304,
+      "heldout_detection": 0.0010469833791388562,
+      "benign_test_alert_rate": 0.06934986167269631,
+      "benign_alerts_per_10k": 693.4986167269632
+    }
+  },
+  "halves": {
+    "dev": {
+      "A_pool_raw": 0.25268817584874725,
+      "A_pool_z": 0.9597825979413683,
+      "A_pool_pct": 0.96564362160835,
+      "A_sib_raw": 0.9902265464999247,
+      "A_sib_z": 0.9903037885241859,
+      "FPR95_pool_raw": 0.7587274782555823,
+      "FPR95_pool_z": 0.1342778255305859,
+      "n_unknown": 68769,
+      "n_known": 723634,
+      "n_sibling": 181019,
+      "absorbed_by_sibling": 0.9996946298477511,
+      "n_fallback_classes": 3,
+      "A_pool_msp": 0.25200477419182354,
+      "A_pool_pc": 0.25168882332109066,
+      "A_sib_pc": 0.9902264709084614,
+      "FPR95_pool_pc": 0.7587274782555823,
+      "known_macro_f1_19": 0.7970941857063217,
+      "heldout_called_attack": 0.9998545856417863,
+      "absorber": "TCP_IP-DDoS-UDP",
+      "absorber_share": 0.9996946298477511,
+      "absorber_val_pct": 0.857797824553588,
+      "stage3": {
+        "raw_b0.01": {
+          "threshold": -3.894819021224973,
+          "heldout_detection": 0.0012069391731739593,
+          "benign_test_alert_rate": 0.025696956799319003,
+          "benign_alerts_per_10k": 256.96956799319
+        },
+        "raw_b0.05": {
+          "threshold": -5.019147276878357,
+          "heldout_detection": 0.0013959778388518082,
+          "benign_test_alert_rate": 0.11167269631836561,
+          "benign_alerts_per_10k": 1116.7269631836562
+        },
+        "z_b0.01": {
+          "threshold": 3.5027245234395687,
+          "heldout_detection": 0.5872704270819701,
+          "benign_test_alert_rate": 0.029261545009576506,
+          "benign_alerts_per_10k": 292.6154500957651
+        },
+        "z_b0.05": {
+          "threshold": 1.5711479888045041,
+          "heldout_detection": 0.9059605345431808,
+          "benign_test_alert_rate": 0.11337518620983188,
+          "benign_alerts_per_10k": 1133.7518620983187
+        },
+        "pc_b0.01": {
+          "threshold": -0.07203723825514081,
+          "heldout_detection": 0.0007125303552472771,
+          "benign_test_alert_rate": 0.03511385401149181,
+          "benign_alerts_per_10k": 351.1385401149181
+        },
+        "pc_b0.05": {
+          "threshold": -1.684368908405304,
+          "heldout_detection": 0.0009451933283892451,
+          "benign_test_alert_rate": 0.12779314747818685,
+          "benign_alerts_per_10k": 1277.9314747818685
+        }
+      }
+    },
+    "eval": {
+      "A_pool_raw": 0.2528368949216902,
+      "A_pool_z": 0.9614737182529123,
+      "A_pool_pct": 0.9672190929781377,
+      "A_sib_raw": 0.9898192567020757,
+      "A_sib_z": 0.9898504741855816,
+      "FPR95_pool_raw": 0.7588593775910674,
+      "FPR95_pool_z": 0.1273022497374385,
+      "n_unknown": 68769,
+      "n_known": 723640,
+      "n_sibling": 181021,
+      "absorbed_by_sibling": 0.9995055911820733,
+      "n_fallback_classes": 3,
+      "A_pool_msp": 0.2517390780275064,
+      "A_pool_pc": 0.25188344284185543,
+      "A_sib_pc": 0.9898191878591762,
+      "FPR95_pool_pc": 0.7588593775910674,
+      "known_macro_f1_19": 0.8048828360924718,
+      "heldout_called_attack": 0.9998691270776077,
+      "absorber": "TCP_IP-DDoS-UDP",
+      "absorber_share": 0.9995055911820733,
+      "absorber_val_pct": 0.857797824553588,
+      "stage3": {
+        "raw_b0.01": {
+          "threshold": -3.894819021224973,
+          "heldout_detection": 0.0013959778388518082,
+          "benign_test_alert_rate": 0.0017024898914662695,
+          "benign_alerts_per_10k": 17.024898914662696
+        },
+        "raw_b0.05": {
+          "threshold": -5.019147276878357,
+          "heldout_detection": 0.0017885966060288794,
+          "benign_test_alert_rate": 0.011278995530964035,
+          "benign_alerts_per_10k": 112.78995530964035
+        },
+        "z_b0.01": {
+          "threshold": 3.5027245234395687,
+          "heldout_detection": 0.5828789134639154,
+          "benign_test_alert_rate": 0.002074909555224516,
+          "benign_alerts_per_10k": 20.74909555224516
+        },
+        "z_b0.05": {
+          "threshold": 1.5711479888045041,
+          "heldout_detection": 0.9043173522953657,
+          "benign_test_alert_rate": 0.010746967439880826,
+          "benign_alerts_per_10k": 107.46967439880825
+        },
+        "pc_b0.01": {
+          "threshold": -0.07203723825514081,
+          "heldout_detection": 0.0008434032776396341,
+          "benign_test_alert_rate": 0.0016492870823579485,
+          "benign_alerts_per_10k": 16.492870823579484
+        },
+        "pc_b0.05": {
+          "threshold": -1.684368908405304,
+          "heldout_detection": 0.0011487734298884671,
+          "benign_test_alert_rate": 0.010906575867205788,
+          "benign_alerts_per_10k": 109.06575867205788
+        }
+      }
+    }
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.053913773811866204,
+      "energy_in": 0.18258973550789726,
+      "energy_out": 0.2530593061747984,
+      "steps": 4219,
+      "seconds": 186.0
+    }
+  ],
+  "seconds": 216.8,
+  "peak_gpu_mb": 222.1
+}

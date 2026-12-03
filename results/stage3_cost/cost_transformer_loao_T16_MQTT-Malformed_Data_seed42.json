@@ -1,0 +1,41 @@
+{
+  "energy": {
+    "ms_per_window_median": 0.14930341796848268,
+    "ms_per_window_all": [
+      0.13265639648407657,
+      0.16578134765632413,
+      0.14930341796848268,
+      0.1523681640622776,
+      0.13884936523433922
+    ]
+  },
+  "knn": {
+    "ms_per_window_median": 2.0930102050780164,
+    "ms_per_window_all": [
+      2.3473914062503987,
+      3.018627197265644,
+      1.9497206542968826,
+      2.0930102050780164,
+      1.8920100585937405
+    ]
+  },
+  "knn_bank_windows": 200000,
+  "embedding_dim": 128,
+  "knn_extra_memory_mb": 97.65625,
+  "energy_extra_memory_mb": 0.0,
+  "run": "transformer_loao_T16_MQTT-Malformed_Data_seed42",
+  "threads": 1,
+  "batch": 1024,
+  "k": 50,
+  "versions": {
+    "python": "3.12.4",
+    "numpy": "2.5.3",
+    "sklearn": "1.9.1",
+    "host": "host",
+    "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "torch": "2.5.1+cu121",
+    "cuda": true,
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU"
+  },
+  "script_sha256": "59e47bf078ff12abbac22be2bc44444238a899c174279b9a0caeed56d15c73ba"
+}

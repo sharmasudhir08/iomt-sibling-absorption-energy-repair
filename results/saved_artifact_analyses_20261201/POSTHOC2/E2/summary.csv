@@ -1,0 +1,17 @@
+model,score,budget,threshold_from,AR_mean,AR_max,n,floods,other,AR_abs_dev_from_budget
+trace_moe,raw,0.01,first-half Benign,0.00128,0.00537,125,0.0012,0.13875,0.00872
+trace_moe,raw,0.01,validation,0.00299,0.01383,125,0.00138,0.20596,0.00707
+trace_moe,raw,0.05,first-half Benign,0.00705,0.12715,125,0.00146,0.25171,0.04418
+trace_moe,raw,0.05,validation,0.01664,0.08683,125,0.00184,0.36765,0.03395
+trace_moe,z,0.01,first-half Benign,0.00132,0.00543,125,0.12693,0.09285,0.00868
+trace_moe,z,0.01,validation,0.00318,0.01325,125,0.1842,0.15273,0.00691
+trace_moe,z,0.05,first-half Benign,0.00739,0.12497,125,0.22076,0.20924,0.04381
+trace_moe,z,0.05,validation,0.01686,0.08571,125,0.29925,0.32893,0.03371
+transformer,raw,0.01,first-half Benign,0.00262,0.00686,125,0.00053,0.13982,0.00738
+transformer,raw,0.01,validation,0.00437,0.01016,125,0.00061,0.19644,0.00563
+transformer,raw,0.05,first-half Benign,0.01525,0.02724,125,0.00085,0.29593,0.03475
+transformer,raw,0.05,validation,0.02446,0.0407,125,0.00093,0.36699,0.02554
+transformer,z,0.01,first-half Benign,0.00208,0.00511,125,0.06173,0.09444,0.00792
+transformer,z,0.01,validation,0.00422,0.01021,125,0.07234,0.1695,0.00578
+transformer,z,0.05,first-half Benign,0.01341,0.02618,125,0.10042,0.24722,0.03659
+transformer,z,0.05,validation,0.02388,0.03703,125,0.11751,0.34849,0.02612

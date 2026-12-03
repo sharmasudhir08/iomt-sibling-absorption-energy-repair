@@ -1,0 +1,41 @@
+{
+  "energy": {
+    "ms_per_window_median": 0.3012490234373111,
+    "ms_per_window_all": [
+      0.22631572265652267,
+      0.3559314941403713,
+      0.36215058593747074,
+      0.2627825195311573,
+      0.3012490234373111
+    ]
+  },
+  "knn": {
+    "ms_per_window_median": 2.2010152343749922,
+    "ms_per_window_all": [
+      1.966224658203064,
+      2.2010152343749922,
+      2.532732958984596,
+      2.1820959472655943,
+      2.229630322265752
+    ]
+  },
+  "knn_bank_windows": 200000,
+  "embedding_dim": 128,
+  "knn_extra_memory_mb": 97.65625,
+  "energy_extra_memory_mb": 0.0,
+  "run": "trace_moe_loao_T16_Recon-VulScan_seed42",
+  "threads": 1,
+  "batch": 1024,
+  "k": 50,
+  "versions": {
+    "python": "3.12.4",
+    "numpy": "2.5.3",
+    "sklearn": "1.9.1",
+    "host": "host",
+    "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "torch": "2.5.1+cu121",
+    "cuda": true,
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU"
+  },
+  "script_sha256": "59e47bf078ff12abbac22be2bc44444238a899c174279b9a0caeed56d15c73ba"
+}

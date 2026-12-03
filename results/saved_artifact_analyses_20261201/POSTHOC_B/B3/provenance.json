@@ -1,0 +1,21 @@
+{
+  "item": "B3",
+  "label": "exploratory (sensitivity)",
+  "inputs": [
+    "runs/final/*/<arm>/scores.npz"
+  ],
+  "note": "self-check official variant: max |A_pool_z diff| 1.1e-16; max |DR_z@1% diff| 1.1e-16",
+  "script": ".\\scripts\\p8_13_posthoc_analyses.py",
+  "script_sha256": "0099412aebe5522b7b2afe709e3701263d43ae8a6364064bb3b1bc0e5c723416",
+  "time": "2026-12-01T15:42:18",
+  "versions": {
+    "python": "3.12.4",
+    "numpy": "2.5.3",
+    "sklearn": "1.9.1",
+    "host": "host",
+    "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "torch": "2.5.1+cu121",
+    "cuda": true,
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU"
+  }
+}

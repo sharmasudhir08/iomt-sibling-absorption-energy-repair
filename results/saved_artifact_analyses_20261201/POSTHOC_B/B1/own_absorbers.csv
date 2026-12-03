@@ -1,0 +1,11 @@
+model,attack,sibling_fixed,absorber_own
+trace_moe,TCP_IP-DoS-UDP,TCP_IP-DDoS-UDP,TCP_IP-DDoS-UDP
+trace_moe,MQTT-DDoS-Publish_Flood,MQTT-DoS-Publish_Flood,MQTT-DoS-Publish_Flood
+trace_moe,ARP_Spoofing,Benign,Benign
+trace_moe,Recon-VulScan,Benign,Benign
+trace_moe,MQTT-Malformed_Data,Benign,Benign
+transformer,TCP_IP-DoS-UDP,TCP_IP-DDoS-UDP,TCP_IP-DDoS-UDP
+transformer,MQTT-DDoS-Publish_Flood,MQTT-DoS-Publish_Flood,MQTT-DoS-Publish_Flood
+transformer,ARP_Spoofing,Benign,Benign
+transformer,Recon-VulScan,Benign,Benign
+transformer,MQTT-Malformed_Data,Benign,Benign
