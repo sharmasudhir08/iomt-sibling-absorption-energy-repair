@@ -21,7 +21,7 @@ sha256sum -c SHA256SUMS.txt
 
 On Windows, run the last command in Git Bash.
 
-### Step 2: recompute the main tables
+### Step 2: recompute the main result tables
 
 Install pandas (`pip install pandas`), save the code below as `verify.py` in the repository folder and run `python verify.py`.
 
@@ -32,29 +32,29 @@ import pandas as pd
 R = "results/"
 show = lambda title, x: print("\n== " + title + "\n" + x.to_string())
 
-# Table I, hypothesis tests: mean, 95% interval (lo, hi) and verdict
+# Table II, hypothesis tests: mean, 95% interval (lo, hi) and verdict
 for f in ["stage1/hypotheses.csv", "stage1b/hypotheses.csv", "stage2/final_eval/verdicts.csv"]:
     t = pd.read_csv(R + f)
     keep = [c for c in ["hypothesis", "model", "group", "contrast", "mean", "lo", "hi", "verdict"] if c in t]
-    show("Table I: " + f, t[keep].round(3))
-print("\n== Table I: H5 and H6\n" + open(R + "stage2/final_eval/h5_h6.json").read())
+    show("Table II: " + f, t[keep].round(3))
+print("\n== Table II: H5 and H6\n" + open(R + "stage2/final_eval/h5_h6.json").read())
 
 arms = ["base", "N", "G", "P", "F2"]
 
-# Table II, within-sibling AUROC: mean (lowest, highest seed)
+# Table III, within-sibling AUROC: mean (lowest, highest seed)
 a = pd.read_csv(R + "stage2/final_eval/per_arm.csv")
 g = a[a.arm.isin(arms)].groupby(["model", "attack", "arm"]).A_sib_raw
 t = g.agg(lambda v: f"{v.mean():.2f} ({v.min():.2f}-{v.max():.2f})").unstack()[arms]
-show("Table II", t)
+show("Table III", t)
 
-# Table III, flood detection at a 1% Benign budget (raw and normalized score) and Benign test alert rate
+# Table IV, flood detection at a 1% Benign budget (raw and normalized score) and Benign test alert rate
 s = pd.read_csv(R + "stage2/final_eval/stage3.csv")
 s = s[s.attack.isin(["TCP_IP-DoS-UDP", "MQTT-DDoS-Publish_Flood"]) & s.arm.isin(arms)]
 s = s[s.score_budget.isin(["raw_b0.01", "z_b0.01"])]
 d = s.groupby(["model", "arm", "attack", "score_budget"]).heldout_detection.mean().unstack(["attack", "score_budget"])
-show("Table III: detection", d.round(3))
+show("Table IV: detection", d.round(3))
 ar = s[s.score_budget == "z_b0.01"].groupby(["model", "arm"]).benign_test_alert_rate.mean() * 100
-show("Table III: Benign alert rate (%)", ar.round(2))
+show("Table IV: Benign alert rate (%)", ar.round(2))
 
 # H9, later test on the BiLSTM-DNN
 show("H9", pd.read_csv(R + "saved_artifact_analyses_20261201/POSTHOC2/H9_bilstm/verdicts.csv"))
@@ -66,16 +66,16 @@ Paths are under `results/`; `SA/` stands for `saved_artifact_analyses_20261201/`
 
 | Main paper | Result files | Script |
 |---|---|---|
-| Table I (H1, H2) | `stage1/hypotheses.csv` | `p8_01` |
-| Table I (H7, H8) | `stage1b/hypotheses.csv` | `p8_06` |
-| Table I (H3 to H6) | `stage2/final_eval/verdicts.csv`, `stage2/final_eval/h5_h6.json` | `p8_04` |
-| Table II | `stage2/final_eval/per_arm.csv`, column `A_sib_raw` | `p8_04` |
-| Table III | `stage2/final_eval/stage3.csv`, rows `raw_b0.01` and `z_b0.01` | `p8_04` |
+| Table II (H1, H2) | `stage1/hypotheses.csv` | `p8_01` |
+| Table II (H7, H8) | `stage1b/hypotheses.csv` | `p8_06` |
+| Table II (H3 to H6) | `stage2/final_eval/verdicts.csv`, `stage2/final_eval/h5_h6.json` | `p8_04` |
+| Table III | `stage2/final_eval/per_arm.csv`, column `A_sib_raw` | `p8_04` |
+| Table IV | `stage2/final_eval/stage3.csv`, rows `raw_b0.01` and `z_b0.01` | `p8_04` |
 | Fig. 2 (decomposition) | `stage1/per_model_attack.csv` | `p8_01` |
 | Fig. 3 (absorber energy) | `stage1_exploratory/absorber_energy_per_run.csv`, `stage2/final_eval/per_arm.csv` | `p8_05`, `p8_04` |
 | Scoring cost | `stage3_cost/` | `p8_07` |
 
-Fig. 1 is a diagram of the study and has no result file.
+Table I compares this work with other studies and Fig. 1 is a diagram of the study; neither has a result file.
 
 | Supplement | Result files | Script |
 |---|---|---|
